@@ -1,0 +1,42 @@
+﻿@rendermode pageRenderMode
+@page "/"
+
+
+    <div class="ttt-page">
+        <div class="ttt-wrap">
+            <section class="ttt-board" aria-label="Tic Tac Toe board">
+
+                @foreach(int x in XCoordinates)
+                {
+                    @foreach(int y in YCoordinates)
+                    {
+                        <button class="ttt-cell @GetPlayerCssString(x, y)"type="button"></button>
+                    }
+                }
+
+            </section>
+
+            <aside class="ttt-side" aria-label="Score and controls">
+                <div class="ttt-card">
+                    <div class="ttt-title">Score</div>
+
+                    <div class="ttt-score">
+                        <div class="ttt-row"><span>Aktualny gracz: </span><strong>@CurrentPlayer.Field.ToString()</strong></div>
+                        <br />
+                        <div class="ttt-row"><span>X</span><strong>@PlayerX.Score</strong></div>
+                        <div class="ttt-row"><span>O</span><strong>@PlayerY.Score</strong></div>
+                        <div class="ttt-row ttt-row-muted"><span>Remisy</span><strong>@DrawsCount</strong></div>
+                    </div>
+                </div>
+
+                <button class="ttt-reset" type="button" @onclick="@RestartGame">Restart</button>
+            </aside>
+        </div>
+    </div>
+    
+
+@code
+{
+    private static IComponentRenderMode pageRenderMode =
+    new InteractiveServerRenderMode(prerender: false);
+}

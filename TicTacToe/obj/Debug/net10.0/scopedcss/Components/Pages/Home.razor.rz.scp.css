@@ -1,0 +1,150 @@
+/* pewniak: plansza zawsze widoczna i wycentrowana */
+.ttt-page[b-vv83bd8y2d] {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background: #0b1020;
+    color: #fff;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.ttt-wrap[b-vv83bd8y2d] {
+    width: min(900px, 96vw);
+    display: grid;
+    grid-template-columns: auto 260px;
+    gap: 18px;
+    align-items: center;
+}
+
+@media (max-width: 720px) {
+    .ttt-wrap[b-vv83bd8y2d] {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+}
+
+/* board */
+.ttt-board[b-vv83bd8y2d] {
+    width: min(70vmin, 440px);
+    height: min(70vmin, 440px); /* zamiast aspect-ratio => zawsze działa */
+    min-width: 240px;
+    min-height: 240px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.18);
+}
+
+/* cells */
+.ttt-cell[b-vv83bd8y2d] {
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 14px;
+    background: rgba(255,255,255,0.08);
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    font-size: clamp(28px, 8vmin, 58px);
+    font-weight: 800;
+    color: #fff;
+    transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+    position: relative; /* konieczne */
+    overflow: hidden; /* znak nie może nic rozpychać */
+}
+
+    .ttt-cell:hover[b-vv83bd8y2d] {
+        transform: translateY(-1px);
+        background: rgba(255,255,255,0.12);
+        border-color: rgba(255,255,255,0.35);
+    }
+
+    .ttt-cell:active[b-vv83bd8y2d] {
+        transform: translateY(0);
+    }
+
+    .ttt-cell:focus-visible[b-vv83bd8y2d] {
+        outline: 3px solid rgba(34,211,238,0.55);
+        outline-offset: 2px;
+    }
+
+/* right panel */
+.ttt-side[b-vv83bd8y2d] {
+    display: grid;
+    gap: 12px;
+}
+.ttt-cell.is-x[b-vv83bd8y2d]::before {
+    content: "X";
+    color: #22d3ee;
+    text-shadow: 0 0 12px rgba(34,211,238,0.8);
+}
+
+.ttt-cell.is-o[b-vv83bd8y2d]::before {
+    content: "O";
+    color: #f472b6;
+    text-shadow: 0 0 12px rgba(244,114,182,0.8);
+}
+
+.ttt-cell.is-x[b-vv83bd8y2d]::before,
+.ttt-cell.is-o[b-vv83bd8y2d]::before {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: 64px; /* 🔥 STAŁY rozmiar */
+    font-weight: 900;
+    line-height: 1; /* 🔥 zabija rozpychanie */
+    pointer-events: none;
+    animation: pop 120ms ease-out;
+}
+.ttt-card[b-vv83bd8y2d] {
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.18);
+}
+
+.ttt-title[b-vv83bd8y2d] {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin-bottom: 10px;
+}
+
+.ttt-score[b-vv83bd8y2d] {
+    display: grid;
+    gap: 8px;
+}
+
+.ttt-row[b-vv83bd8y2d] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.ttt-row-muted[b-vv83bd8y2d] {
+    opacity: 0.8;
+}
+
+/* reset button */
+.ttt-reset[b-vv83bd8y2d] {
+    padding: 12px 14px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.10);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+    .ttt-reset:hover[b-vv83bd8y2d] {
+        background: rgba(255,255,255,0.14);
+        border-color: rgba(255,255,255,0.35);
+    }

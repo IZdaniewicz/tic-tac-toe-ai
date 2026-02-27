@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\pages\\home.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\pages\\home.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\game\\tictactoegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\game\\tictactoegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\pages\\home.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\pages\\home.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|c:\\users\\igor\\source\\repos\\tictactoe\\tictactoe\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DCF5BF1-4DDB-E550-9CCB-7C7534CD0E49}|TicTacToe\\TicTacToe.csproj|solutionrelative:tictactoe\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor.cs",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\Pages\\Home.razor.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor.cs",
+              "RelativeToolTip": "TicTacToe\\Components\\Pages\\Home.razor.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv1UAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:39:33.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Program.cs",
+              "RelativeDocumentMoniker": "TicTacToe\\Program.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Program.cs",
+              "RelativeToolTip": "TicTacToe\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:50:19.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicTacToeGame.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Game\\TicTacToeGame.cs",
+              "RelativeDocumentMoniker": "TicTacToe\\Game\\TicTacToeGame.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Game\\TicTacToeGame.cs",
+              "RelativeToolTip": "TicTacToe\\Game\\TicTacToeGame.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAvwG0BAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:04:08.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.razor.css",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor.css",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\Pages\\Home.razor.css",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor.css",
+              "RelativeToolTip": "TicTacToe\\Components\\Pages\\Home.razor.css",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-29T19:46:14.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\_Imports.razor",
+              "RelativeToolTip": "TicTacToe\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T19:51:27.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\App.razor",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\App.razor",
+              "RelativeToolTip": "TicTacToe\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T19:51:25.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "TicTacToe\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T19:45:54.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "TicTacToe\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\TicTacToe\\TicTacToe\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "TicTacToe\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T19:45:35.586Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
